@@ -8,15 +8,4 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Models
-*.h5
-*.keras
-*.ckpt
-checkpoints/
 
-# Data
-data/
-dataset/
-datasets/
-raw_data/
-processed_data/
