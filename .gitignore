@@ -1,2 +1,22 @@
-# mac
+# macOS
 .DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+
+# Data
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
